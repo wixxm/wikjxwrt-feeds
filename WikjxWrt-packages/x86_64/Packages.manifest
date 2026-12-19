@@ -1,0 +1,457 @@
+Package: ddns-go
+Version: 6.17.1-r1
+Depends: ca-bundle, libc
+Provides: ddns-go-any
+Source: feeds/wikjxwrt/ddns-go
+License: MIT
+URL: https://github.com/jeessy2/ddns-go
+Maintainer: sirpdboy <herboy2008@gmail.com>
+Architecture: x86_64
+Installed-Size: 12425989
+Description: A simple and easy-to-use IP binding domain name tool that supports IPV4 and IPV6.
+
+Package: fw_download_tool
+Version: 1
+Depends: libc, libcurl4
+Provides: fw_download_tool-any
+Source: feeds/wikjxwrt/fw_download_tool
+License: GPL-3.0
+Maintainer: sbwml <admin@cooluc.com>
+Architecture: x86_64
+Installed-Size: 12133
+Description: Firmware downloader
+
+Package: geo2txt
+Version: 1.0.1-r1
+Depends: libc
+Provides: geo2txt-any
+Source: feeds/wikjxwrt/geo2txt
+License: GPL-3.0
+URL: https://github.com/sbwml/geo2txt
+Maintainer: sbwml <admin@cooluc.com>
+Architecture: x86_64
+Installed-Size: 16092
+Description: V2ray geosite & geoip unpacking CLI tool
+
+Package: luci-app-argon-config
+Version: 1.0-r20230608
+Depends: libc, luci-theme-argon
+Provides: luci-app-argon-config-any
+Source: feeds/wikjxwrt/luci-app-argon-config
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 7642
+Description: LuCI app for Argon theme configuration
+
+Package: luci-app-arpbind
+Version: 26.353.13276~0917d94
+Depends: ip, libc, luci-lua-runtime
+Provides: luci-app-arpbind-any
+Source: feeds/wikjxwrt/luci-app-arpbind
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 3128
+Description: ARP Binding
+
+Package: luci-app-cpu-status
+Version: 0.5.0-r1
+Depends: libc
+Provides: luci-app-cpu-status-any
+Source: feeds/wikjxwrt/luci-app-cpu-status
+License: MIT
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 8557
+Description: CPU utilization info for the LuCI status page
+
+Package: luci-app-ddns-go
+Version: 1.6.8-r20260323
+Depends: ddns-go, libc
+Provides: luci-app-ddns-go-any
+Source: feeds/wikjxwrt/luci-app-ddns-go
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 25001
+Description: LuCI Support for Dynamic ddns-go Client
+
+Package: luci-app-diskman
+Version: 26.353.13276~0917d94
+Depends: blkid, btrfs-progs, e2fsprogs, libc, lsblk, luci-lua-runtime, parted, smartmontools
+Provides: luci-app-diskman-any
+Source: feeds/wikjxwrt/luci-app-diskman
+License: AGPL-3.0
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 90371
+Description: Disk Manager interface for LuCI
+
+Package: luci-app-fileassistant
+Version: 26.353.13276~0917d94
+Depends: libc, luci-lua-runtime
+Provides: luci-app-fileassistant-any
+Source: feeds/wikjxwrt/luci-app-fileassistant
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 23916
+Description: LuCI support for Fileassistant
+
+Package: luci-app-lucky
+Version: 3.0.0-r31
+Depends: libc, libubus-lua, libuci-lua, lua, luci-lib-ip, luci-lib-jsonc, luci-lib-nixio, luci-lua-runtime, lucky, rpcd-mod-file
+Provides: luci-app-lucky-any
+Source: feeds/wikjxwrt/luci-app-lucky
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 187108
+Description: Manage the Lucky service and its basic web settings.
+
+Package: luci-app-maofan
+Version: 1.3.1-r1
+Depends: libc, luci-base, maofan-data
+Provides: luci-app-maofan-any
+Source: feeds/wikjxwrt/luci-app-maofan
+License: Apache-2.0
+Architecture: x86_64
+Installed-Size: 317880
+Description: Maofan app
+
+Package: luci-app-mosdns
+Version: 1.7.15-r1
+Depends: geo2txt, libc, mosdns, uclient-fetch, ucode, v2ray-geoip, v2ray-geosite
+Provides: luci-app-mosdns-any
+Source: feeds/wikjxwrt/luci-app-mosdns
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 402803
+Description: LuCI Support for mosdns
+
+Package: luci-app-netdata
+Version: 1.0-r3
+Depends: libc, luci-lua-runtime, netdata
+Provides: luci-app-netdata-any
+Source: feeds/wikjxwrt/luci-app-netdata
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 615
+Description: LuCI support for Netdata
+
+Package: luci-app-nikki
+Version: 1.27.0-r1
+Depends: libc, luci-base, nikki
+Provides: luci-app-nikki-any
+Source: feeds/wikjxwrt/luci-app-nikki
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 48165
+Description: LuCI Support for nikki
+
+Package: luci-app-openclash
+Version: 0.48.002
+Depends: bash, ca-bundle, curl, dnsmasq-full, ip-full, kmod-tun, libc, ruby, ruby-yaml, unzip
+Provides: luci-app-openclash-any
+Source: feeds/wikjxwrt/luci-app-openclash
+Maintainer: vernesong
+Architecture: all
+Installed-Size: 69275848
+Description: A LuCI support for clash
+
+Package: luci-app-ota
+Version: 1.2-r1
+Depends: fw_download_tool, jsonfilter, libc, luci-lua-runtime
+Provides: luci-app-ota-any
+Source: feeds/wikjxwrt/luci-app-ota
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 31605
+Description: LuCI for OTA upgrade
+
+Package: luci-app-poweroffdevice
+Version: 1-r4
+Depends: libc, luci-lua-runtime
+Provides: luci-app-poweroffdevice-any
+Source: feeds/wikjxwrt/luci-app-poweroffdevice
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 2297
+Description: provides Web UI to shut down (power off) your device.
+
+Package: luci-app-ramfree
+Version: 26.353.13276~0917d94
+Depends: libc, luci-lua-runtime
+Provides: luci-app-ramfree-any
+Source: feeds/wikjxwrt/luci-app-ramfree
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 597
+Description: luci-app-ramfree
+
+Package: luci-app-wechatpush
+Version: 3.6.13
+Depends: bash, curl, iputils-arping, jq, libc, luci-lua-runtime, wrtbwmon
+Provides: luci-app-wechatpush-any
+Source: feeds/wikjxwrt/luci-app-wechatpush
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 256202
+Description: LuCI support for wechatpush
+
+Package: luci-app-wrtbwmon
+Version: 2.0.13-r1
+Depends: libc, wrtbwmon
+Provides: luci-app-wrtbwmon-any
+Source: feeds/wikjxwrt/luci-app-wrtbwmon
+License: Apache-2.0
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 22640
+Description: A Luci module that uses wrtbwmon to track bandwidth usage
+
+Package: luci-i18n-argon-config-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-argon-config
+Provides: luci-i18n-argon-config-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-argon-config
+Maintainer: jerrykuku <jerrykuku@qq.com>
+Architecture: all
+Installed-Size: 1983
+Description: Translation for luci-app-argon-config - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-arpbind-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-arpbind
+Provides: luci-i18n-arpbind-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-arpbind
+Architecture: all
+Installed-Size: 401
+Description: Translation for luci-app-arpbind - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-cpu-status-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-cpu-status
+Provides: luci-i18n-cpu-status-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-cpu-status
+License: MIT
+Architecture: all
+Installed-Size: 347
+Description: Translation for luci-app-cpu-status - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-ddns-go-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-ddns-go
+Provides: luci-i18n-ddns-go-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-ddns-go
+Maintainer: sirpdboy <herboy2008@gmail.com>
+Architecture: all
+Installed-Size: 2581
+Description: Translation for luci-app-ddns-go - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-diskman-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-diskman
+Provides: luci-i18n-diskman-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-diskman
+License: AGPL-3.0
+Maintainer: lisaac <lisaac.cn@gmail.com>
+Architecture: all
+Installed-Size: 2749
+Description: Translation for luci-app-diskman - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-lucky-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-lucky
+Provides: luci-i18n-lucky-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-lucky
+Architecture: all
+Installed-Size: 10989
+Description: Translation for luci-app-lucky - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-mosdns-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-mosdns
+Provides: luci-i18n-mosdns-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-mosdns
+Maintainer: sbwml <admin@cooluc.com>
+Architecture: all
+Installed-Size: 12323
+Description: Translation for luci-app-mosdns - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-netdata-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-netdata
+Provides: luci-i18n-netdata-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-netdata
+Architecture: all
+Installed-Size: 197
+Description: Translation for luci-app-netdata - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-nikki-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-nikki
+Provides: luci-i18n-nikki-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-nikki
+Architecture: all
+Installed-Size: 8205
+Description: Translation for luci-app-nikki - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-ota-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-ota
+Provides: luci-i18n-ota-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-ota
+Maintainer: jjm2473 <jjm2473@gmail.com>
+Architecture: all
+Installed-Size: 745
+Description: Translation for luci-app-ota - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-poweroffdevice-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-poweroffdevice
+Provides: luci-i18n-poweroffdevice-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-poweroffdevice
+Architecture: all
+Installed-Size: 515
+Description: Translation for luci-app-poweroffdevice - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-ramfree-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-ramfree
+Provides: luci-i18n-ramfree-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-ramfree
+Architecture: all
+Installed-Size: 201
+Description: Translation for luci-app-ramfree - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-wechatpush-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-wechatpush
+Provides: luci-i18n-wechatpush-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-wechatpush
+Maintainer: tty228 <tty228@yeah.net>
+Architecture: all
+Installed-Size: 26783
+Description: Translation for luci-app-wechatpush - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-wrtbwmon-zh-cn
+Version: 26.353.13276~0917d94
+Depends: libc, luci-app-wrtbwmon
+Provides: luci-i18n-wrtbwmon-zh-cn-any
+Source: feeds/wikjxwrt/luci-app-wrtbwmon
+License: Apache-2.0
+Architecture: all
+Installed-Size: 1995
+Description: Translation for luci-app-wrtbwmon - 简体中文 (Simplified Chinese)
+
+Package: luci-theme-argon
+Version: 2.3.1-r20230420
+Depends: curl, jsonfilter, libc, luci-lua-runtime
+Provides: luci-theme-argon-any
+Source: feeds/wikjxwrt/luci-theme-argon
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 4605921
+Description: Argon Theme
+
+Package: luci-theme-maofan
+Version: 1.3.1-r1
+Depends: libc, luci-base
+Provides: luci-theme-maofan-any
+Source: feeds/wikjxwrt/luci-theme-maofan
+License: Apache-2.0
+Architecture: x86_64
+Installed-Size: 154913
+Description: Maofan theme
+
+Package: lucky
+Version: 3.5.0-r1
+Depends: libc
+Provides: lucky-any
+Source: feeds/wikjxwrt/lucky
+License: MIT
+URL: https://github.com/gdy666/lucky
+Maintainer: GDY666 <gdy666@foxmail.com>
+Architecture: x86_64
+Installed-Size: 16795635
+Description: Lucky provides IPv4/IPv6 port forwarding, DDNS, Wake-on-LAN, reverse proxy, ACME automation and related network services.
+
+Package: maofan-data
+Version: 1.3.1-r1
+Depends: libc, rpcd, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci
+Provides: maofan-data-any
+Source: feeds/wikjxwrt/maofan-data
+License: Apache-2.0
+Architecture: x86_64
+Installed-Size: 221879
+Description: MaoFan OpenWrt telemetry collector & backend
+
+Package: maofan-stun
+Version: 1.3.1-r1
+Depends: libc
+Provides: maofan-stun-any
+Source: feeds/wikjxwrt/maofan-stun
+License: Apache-2.0
+URL: https://github.com/huladabang/luci-theme-maofan
+Architecture: x86_64
+Installed-Size: 16044
+Description: Lightweight standalone C RFC 5780 dual-socket STUN NAT classifier used by MaoFan OpenWrt dashboard (luci-app-maofan / maofan-data).
+
+Package: mihomo-meta
+Version: 1.19.35
+Depends: ca-bundle, ip-full, kmod-inet-diag, kmod-tun, libc
+Provides: mihomo=1.19.35, mihomo-meta-any
+Source: feeds/wikjxwrt/mihomo-meta
+License: GPL3.0+
+URL: https://wiki.metacubex.one
+Maintainer: Joseph Mory <morytyann@gmail.com>
+Architecture: x86_64
+Installed-Size: 61218823
+Description: A rule based proxy in Go.
+
+Package: mosdns
+Version: 5.3.4-r15
+Depends: ca-bundle, libc
+Provides: mosdns-any
+Source: feeds/wikjxwrt/mosdns
+License: GPL-3.0
+URL: https://github.com/IrineSistiana/mosdns
+Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
+Architecture: x86_64
+Installed-Size: 17080592
+Description: A plug-in DNS forwarder/splitter
+
+Package: nikki
+Version: 2026.12.12-r1
+Depends: ca-bundle, curl, firewall4, ip-full, kmod-dummy, kmod-inet-diag, kmod-nft-socket, kmod-nft-tproxy, kmod-tun, libc, mihomo, yq
+Provides: nikki-any
+Source: feeds/wikjxwrt/nikki
+License: GPL3.0+
+URL: https://github.com/nikkinikki-org
+Maintainer: Joseph Mory <morytyann@gmail.com>
+Architecture: x86_64
+Installed-Size: 281595
+Description: Transparent Proxy with Mihomo on OpenWrt.
+
+Package: wrtbwmon
+Version: 1.2.1-r3
+Depends: iptables, libc
+Provides: wrtbwmon-any
+Source: feeds/wikjxwrt/wrtbwmon
+Architecture: all
+Installed-Size: 18545
+Description: An CERNET client daemon, Most usually used in China collages.
+
